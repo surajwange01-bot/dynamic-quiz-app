@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 7: Core JavaScript Quiz Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div id="quiz-box">
+            <div class="quiz-header">
+                <h2>Full-Stack Tech Assessment</h2>
+                <span id="progress-text">Question 1 of 4</span>
+            </div>
+            
+            <h3 id="question-text">Loading question data stream...</h3>
+            
+            <div id="answer-options" class="options-grid">
+                </div>
+            
+            <button id="next-btn" class="next-action hidden" disabled>Next Question ➡️</button>
+        </div>
+
+        <div id="score-box" class="score-panel hidden">
+            <h2>Assessment Complete! 🎉</h2>
+            <p>Your engineering metric score is:</p>
+            <h1 id="final-score">0 / 0</h1>
+            <button id="restart-btn" class="restart-action">Retake Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
